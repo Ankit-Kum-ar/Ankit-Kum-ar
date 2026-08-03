@@ -1,26 +1,31 @@
 # Hi there! I'm Ankit Kumar 👋
 
-Welcome to my GitHub space! I'm a **4th-year BTech Computer Science Engineering student**, specializing in **frontend and backend development**. I’m passionate about building dynamic, scalable, and visually appealing web applications. I believe in continuous learning and strive to stay ahead in this ever-evolving tech world.
+Welcome to my GitHub! I'm a Full Stack Developer with 1.6+ years of hands-on experience building scalable, production-grade web applications for US-based clients. I work primarily across the React / Next.js / Node.js / NestJS ecosystem, and I'm passionate about clean architecture, performance optimization, and solving real-world engineering problems.
 
 ---
+## 💼 What I Do
+ 
+Currently working as a **Software Developer at CharmAI Technologies**, where I've contributed across multiple client-facing projects — from building a hotel booking platform from scratch with multi-vendor third-party integrations, to working on high-volume, multi-persona revenue systems, to exploring **RAG-based AI integrations** for smarter, faster query responses.
 
+---
+ 
 ## 🚀 Skills at a Glance
-
-### **Frontend Development**
-- **Languages & Frameworks:** React.js, Redux Toolkit, TailwindCSS, ShadCN UI, DaisyUI, Bootstrap, HTML, CSS, JavaScript
-
-### **Backend Development**
-- **Languages & Frameworks:** Node.js, Express.js
-- **Database Technologies:** MongoDB, PostgreSQL
-- **API Tools:** RESTful APIs, Postman
-
-### **Programming Languages**
-- C, C++, Java, Python
-
-### **Other Technologies**
-- **Version Control:** Git, GitHub
-- **Development Tools:** VS Code, Postman
-
+ 
+### **Frontend**
+React.js, Next.js, Redux Toolkit, TailwindCSS, Ant Design, shadcn/ui, Material UI
+ 
+### **Backend**
+Node.js, Express.js, NestJS, GraphQL, REST APIs
+ 
+### **Databases**
+MongoDB, PostgreSQL, Mongoose
+ 
+### **Languages**
+JavaScript, TypeScript, Python, C++, Java
+ 
+### **Tools & Practices**
+Git, GitHub, Postman, JIRA, Agile Development, Code Review, Docker
+ 
 ---
 
 ## 🛠️ Tech Stack and Tools
@@ -47,23 +52,19 @@ Welcome to my GitHub space! I'm a **4th-year BTech Computer Science Engineering 
 - <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" height="30" alt="Postman" title="Postman" style="background-color: white; border-radius: 5px; padding: 3px;" /> **Postman**
 
 ---
-
 ## 📊 GitHub Analytics
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Ankit-Kum-ar&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" alt="GitHub Streak" style="margin-right: 10px;" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Ankit-Kum-ar&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=onedark&hide_border=false" alt="Languages Graph" />
 </div>
-
 ---
 
-## ❓ Ask Me About:
-- Building interactive UI/UX with React.js and TailwindCSS.
-- Efficient state management with Redux Toolkit.
-- Backend development with Node.js and Express.js.
-- Best practices in web development.
-- Getting started with open-source contributions.
-
+## ❓ Ask Me About
+- Building production-grade full-stack apps with Next.js and NestJS
+- Integrating third-party APIs (payments, inventory, reviews) into real products
+- RAG / LLM-powered features in web applications
+- State management, performance optimization, and clean API design
+- Getting started with open-source contributions (Hacktoberfest '22 & '25 alum)
 ---
 
 ## 📫 Let's Connect!
