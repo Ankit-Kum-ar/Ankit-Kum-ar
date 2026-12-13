@@ -1,79 +1,125 @@
-# Hi there! I'm Ankit Kumar 👋
 
-Welcome to my GitHub! I'm a Full Stack Developer with 1.6+ years of hands-on experience building scalable, production-grade web applications for US-based clients. I work primarily across the React / Next.js / Node.js / NestJS ecosystem, and I'm passionate about clean architecture, performance optimization, and solving real-world engineering problems.
+<h1 align="center">Hi, I'm Ankit Kumar 👋</h1>
 
----
-## 💼 What I Do
- 
-Currently working as a **Software Developer at CharmAI Technologies**, where I've contributed across multiple client-facing projects — from building a hotel booking platform from scratch with multi-vendor third-party integrations, to working on high-volume, multi-persona revenue systems, to exploring **RAG-based AI integrations** for smarter, faster query responses.
+<h3 align="center">Full Stack Software Developer | SDE</h3>
 
----
- 
-## 🚀 Skills at a Glance
- 
-### **Frontend**
-React.js, Next.js, Redux Toolkit, TailwindCSS, Ant Design, shadcn/ui, Material UI
- 
-### **Backend**
-Node.js, Express.js, NestJS, GraphQL, REST APIs
- 
-### **Databases**
-MongoDB, PostgreSQL, Mongoose
- 
-### **Languages**
-JavaScript, TypeScript, Python, C++, Java
- 
-### **Tools & Practices**
-Git, GitHub, Postman, JIRA, Agile Development, Code Review, Docker
- 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Developer;React+%7C+Next.js+%7C+Node.js+%7C+NestJS;Building+Scalable+Production-Ready+Applications;Open+to+SDE+%26+Full+Stack+Opportunities;Immediate+Joiner" alt="Typing SVG" />
+</p>
 
-## 🛠️ Tech Stack and Tools
+<p align="center">
+  <a href="https://www.linkedin.com/in/ankit-kumar-41a243240/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://x.com/AnkitKu4855404">
+    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://ankitkrr.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="mailto:ankitkrr2511@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-### Frontend
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React.js" title="React.js" style="background-color: #20232a; border-radius: 5px; padding: 3px;" /> **React.js**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript" style="background-color: #f7df1e; border-radius: 5px; padding: 3px;" /> **JavaScript**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" title="HTML5" style="background-color: #e34c26; border-radius: 5px; padding: 3px;" /> **HTML5**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" title="CSS3" style="background-color: #1572b6; border-radius: 5px; padding: 3px;" /> **CSS3**
-- <img src="https://skillicons.dev/icons?i=tailwind" height="30" alt="TailwindCSS" title="TailwindCSS" style="background-color: #38b2ac; border-radius: 5px; padding: 3px;" /> **TailwindCSS**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="Bootstrap" title="Bootstrap" style="background-color: #563d7c; border-radius: 5px; padding: 3px;" /> **Bootstrap**
-- <img src="https://raw.githubusercontent.com/saadeghi/files/main/daisyui/logo.svg" height="30" alt="DaisyUI" title="DaisyUI" style="background-color: white; border-radius: 5px; padding: 3px;" /> **DaisyUI**
-
-### Backend
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" title="Node.js" style="background-color: #026e00; border-radius: 5px; padding: 3px;" /> **Node.js**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="Express.js" title="Express.js" style="background-color: white; border-radius: 5px; padding: 3px;" /> **Express.js**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="MongoDB" title="MongoDB" style="background-color: #47a248; border-radius: 5px; padding: 3px;" /> **MongoDB**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL" style="background-color: #336791; border-radius: 5px; padding: 3px;" /> **PostgreSQL**
-
-### Tools
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="VS Code" title="VS Code" style="background-color: #007acc; border-radius: 5px; padding: 3px;" /> **VS Code**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="GitHub" title="GitHub" style="background-color: white; border-radius: 5px; padding: 3px;" /> **GitHub**
-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git" style="background-color: #f05032; border-radius: 5px; padding: 3px;" /> **Git**
-- <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" height="30" alt="Postman" title="Postman" style="background-color: white; border-radius: 5px; padding: 3px;" /> **Postman**
-
----
-## 📊 GitHub Analytics
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ankit-Kum-ar&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" alt="GitHub Streak" style="margin-right: 10px;" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Ankit-Kum-ar&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=onedark&hide_border=false" alt="Languages Graph" />
-</div>
----
-
-## ❓ Ask Me About
-- Building production-grade full-stack apps with Next.js and NestJS
-- Integrating third-party APIs (payments, inventory, reviews) into real products
-- RAG / LLM-powered features in web applications
-- State management, performance optimization, and clean API design
-- Getting started with open-source contributions (Hacktoberfest '22 & '25 alum)
----
-
-## 📫 Let's Connect!
-
-- **LinkedIn:** [Ankit Kumar](https://www.linkedin.com/in/ankit-kumar-41a243240/)
-- **Portfolio:** [ankitkumar.dev](https://ankit--roan.vercel.app/)
-- **Email:** [ankitkrr2511@gmail.com](mailto:ankitkrr2511@gmail.com)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ankit-Kum-ar&label=PROFILE+VISITORS&color=8B5CF6&style=for-the-badge" alt="Profile Visitors">
+</p>
 
 ---
 
-## 🌟 Fun Fact:
-> "I believe that **code** is like magic ✨; with a few keystrokes, we can create something extraordinary that impacts lives!"
+## 👨‍💻 About Me
+
+I'm a Full Stack Software Developer with **2 years of combined experience across internship and full-time roles**, building scalable, production-ready web applications and backend systems.
+
+Previously, I worked at **CharmAI Technologies** and **Nimi Developers**, contributing to real-world products, US-based client projects, backend services and third-party integrations.
+
+- 💼 **Currently seeking:** Software Developer, SDE and Full Stack Developer opportunities.
+- 🚀 **Availability:** Immediate Joiner — available to start immediately.
+- 💻 **Core Technologies:** React, Next.js, Node.js, NestJS and TypeScript.
+- 🔗 **Backend Expertise:** REST APIs, GraphQL, authentication, payment gateways and third-party integrations.
+- 🤖 **Interests:** AI-powered applications, RAG architectures, system design and open-source development.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,java,python" alt="JavaScript, TypeScript, C++, Java, Python">
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css" alt="React, Next.js, Redux, Tailwind, HTML, CSS">
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql" alt="Node.js, Express, NestJS, GraphQL">
+</p>
+
+**Databases & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,docker,git,github,postman" alt="MongoDB, PostgreSQL, Redis, Docker, Git, GitHub, Postman">
+</p>
+
+---
+
+## 💼 Professional Experience
+
+### Software Developer — CharmAI Technologies
+
+- Developed full-stack features for production applications serving US-based clients.
+- Built features for a hotel booking platform using Next.js, NestJS and PostgreSQL.
+- Integrated RateHawk hotel inventory, TripAdvisor reviews and Nuvei payment services.
+- Contributed to sales tracking and high-volume rebate calculation platforms.
+- Worked on an AI-powered HR Q&A proof of concept using RAG and document preprocessing.
+
+### Backend Developer Intern — Nimi Developers
+
+- Contributed to an internal CRM using Node.js, Express.js and MongoDB.
+- Implemented role-based access control, team management APIs and file management.
+- Worked with Cloudinary and backend API integrations.
+
+---
+
+## 🚀 Projects & Achievements
+
+- 🥇 **CivicLens — 1st Place, SheBuilds HackDays 2026:** Built an AI-powered civic management platform focused on privacy and smarter civic reporting.
+- 🌍 **Open Source:** Hacktoberfest contributor with experience collaborating on community-driven projects.
+- ⚙️ **Backend Engineering:** Built authentication systems, RBAC, REST APIs and third-party integrations.
+- 🤖 **AI Applications:** Explored RAG-based document processing and LLM-powered application workflows.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankit-Kum-ar&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit-Kum-ar&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top Languages">
+</p>
+
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=Ankit-Kum-ar&hide_border=true&theme=transparent" alt="GitHub Streak">
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm actively looking for opportunities where I can contribute to building scalable products, solve meaningful engineering challenges and grow as a software engineer.
+
+<p align="center">
+  <a href="https://ankitkrr.vercel.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/ankit-kumar-41a243240/">LinkedIn</a> •
+  <a href="https://x.com/AnkitKu4855404">X (Twitter)</a> •
+  <a href="mailto:ankitkrr2511@gmail.com">Email</a>
+</p>
+
+<h3 align="center">💼 Open to Software Developer | SDE | Full Stack Developer Opportunities</h3>
+<h3 align="center">🚀 Immediate Joiner</h3>
